@@ -1,0 +1,8 @@
+[
+  { "id": "peak-lenin", "name": "Пик Ленина", "height": 7134, "lat": 41.9128, "lon": 72.8128 },
+  { "id": "khan-tengri", "name": "Хан-Тенгри", "height": 6995, "lat": 42.2028, "lon": 78.6733 },
+  { "id": "peak-pobedy", "name": "Пик Победы", "height": 7439, "lat": 41.8578, "lon": 80.0822 },
+  { "id": "tian-shan", "name": "Тань-Шань", "height": 5216, "lat": 42.4572, "lon": 77.8622 },
+  { "id": "ak-shiyrak", "name": "Ак-Шиярак", "height": 5335, "lat": 41.5000, "lon": 75.0000 },
+  { "id": "central-tian-shan", "name": "Центральный Тянь-Шань", "height": 5000, "lat": 42.0000, "lon": 75.5000 }
+]

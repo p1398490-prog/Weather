@@ -1,0 +1,8 @@
+[
+  { "id": "issyk-kul", "name": "Иссык-Куль", "depth": 702, "lat": 42.4608, "lon": 76.9528 },
+  { "id": "son-kul", "name": "Сон-Куль", "depth": 48, "lat": 42.3278, "lon": 75.7653 },
+  { "id": "alakol", "name": "Алаколь", "depth": 47, "lat": 43.7128, "lon": 77.3228 },
+  { "id": "chatyr-kul", "name": "Чатыр-Куль", "depth": 37, "lat": 42.9833, "lon": 77.2833 },
+  { "id": "toktogul", "name": "Токтогул", "depth": 60, "lat": 41.8500, "lon": 75.9167 },
+  { "id": "sary-chelek", "name": "Сары-Челек", "depth": 78, "lat": 41.6500, "lon": 71.4500 }
+]
